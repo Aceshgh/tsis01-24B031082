@@ -1,0 +1,13 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,AC-01,localization,"Open live site and click [data-testid='lang-ru']","Russian text shown and documentElement.lang is ru","Russian text shown and lang is ru",PASS,2026-12-06,docs/evidence/t01.png,
+T-02,AC-02,localization,"Open live site and click [data-testid='lang-kk']","Kazakh text shown and documentElement.lang is kk","Kazakh text shown and lang is kk",PASS,2026-12-06,docs/evidence/t02.png,
+T-03,AC-03,localization,"Open live site and click [data-testid='lang-en']","English text shown and documentElement.lang is en","English text shown and lang is en",PASS,2026-12-06,docs/evidence/t03.png,
+T-04,AC-04,content,"Inspect [data-section='education'] on page","KBTU and Gymnasium No. 38 details visible","KBTU and Gymnasium info visible",PASS,2026-12-06,docs/evidence/t04.png,
+T-05,AC-05,content,"Inspect [data-section='projects'] on page","Unity 3D and project items visible","Projects section visible",PASS,2026-12-06,docs/evidence/t05.png,
+T-06,AC-06,content,"Inspect [data-section='contact'] and [data-section='privacy']","GitHub link and privacy note visible","GitHub link and privacy note visible",PASS,2026-12-06,docs/evidence/t06.png,
+T-07,,responsive,"Set viewport width to 375px in DevTools","No horizontal scrollbar","Zero horizontal overflow at 375px",PASS,2026-12-06,docs/evidence/t07.png,
+T-08,,layout,"Set viewport width to 1440px in DevTools","Balanced desktop layout","Desktop layout renders cleanly",PASS,2026-12-06,docs/evidence/t08.png,
+T-09,,security,"Audit page and repo for PII, secrets, and trackers","No phone, address, IIN, grades, keys, or trackers","Verified clean with zero PII or trackers",PASS,2026-12-06,docs/evidence/t09.png,
+T-10,,transport,"Open site over HTTPS and check Network/Console","HTTPS loads with no 404 or mixed content","HTTPS active and assets loaded",PASS,2026-12-06,docs/evidence/t10.png,"Set base: './' in vite.config.js and uploaded dist/ to htdocs"
+T-11,,accessibility,"Check charset, viewport, title, lang buttons, and img alt","Required metadata, markers, and alt attributes present","All required tags and alt attributes present",PASS,2026-12-06,docs/evidence/t11.png,
+T-12,,manual,"Walk through site on desktop and mobile with a peer","Navigation, language switching, and links work smoothly","Peer test completed with no blockers",PASS,2026-12-06,docs/evidence/t12.png,

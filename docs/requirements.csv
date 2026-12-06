@@ -1,0 +1,27 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language between kk, ru, and en,high,1
+FR-02,FR,,Switching language updates html lang attribute to kk, ru, or en,high,1
+FR-03,FR,,Site displays hero and about sections with portrait and alt text,high,1
+FR-04,FR,,Site displays education section for KBTU and Gymnasium No. 38,high,1
+FR-05,FR,,Site displays experience and projects section including Unity 3D and hackathons,high,1
+FR-06,FR,,Site displays music and extracurriculars including KBTU orchestra,medium,1
+FR-07,FR,,Site displays future plans focused on a career in game development,medium,2
+FR-08,FR,,Site displays GitHub contact link and privacy notice,high,2
+NFR-01,NFR,,Pages use UTF-8 encoding and render Kazakh characters cleanly,high,1
+NFR-02,NFR,,Site is served over HTTPS with no broken assets or mixed content,high,2
+NFR-03,NFR,,Mobile layout at 375px width has no horizontal scrolling,high,1
+NFR-04,NFR,,Built and hosted using free tools and free hosting with zero paid subscriptions,high,1
+NFR-05,NFR,,Excludes sensitive personal data such as phone, address, IIN, grades, and documents,high,1
+NFR-06,NFR,,Contains no advertising or third-party tracking scripts,high,2
+US-01,US,FR-01,As a visitor I want to view the site in Russian,high,1
+AC-01,AC,US-01,"Given the portfolio is loaded, When I click [data-testid='lang-ru'], Then Russian copy appears and html lang becomes ru",high,1
+US-02,US,FR-01,As a visitor I want to view the site in Kazakh,high,1
+AC-02,AC,US-02,"Given the portfolio is loaded, When I click [data-testid='lang-kk'], Then Kazakh copy appears and html lang becomes kk",high,1
+US-03,US,FR-01,As a visitor I want to view the site in English,high,1
+AC-03,AC,US-03,"Given the portfolio is loaded, When I click [data-testid='lang-en'], Then English copy appears and html lang becomes en",high,1
+US-04,US,FR-04,As a visitor I want to read education details about KBTU,high,1
+AC-04,AC,US-04,"Given [data-section='education'] is viewed, When the section renders, Then KBTU Computing Engineering and Software is displayed",high,1
+US-05,US,FR-05,As a visitor I want to see projects and game dev background,high,2
+AC-05,AC,US-05,"Given [data-section='projects'] is viewed, When the section renders, Then Unity 3D and project details are displayed",high,2
+US-06,US,FR-08,As a visitor I want to open GitHub and check privacy info,high,2
+AC-06,AC,US-06,"Given [data-section='contact'] and [data-section='privacy'] are viewed, When rendered, Then GitHub link and no-tracking notice appear",high,2
