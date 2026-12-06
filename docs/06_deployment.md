@@ -1,11 +1,11 @@
 # Deployment and launch
 
 ## Hosting platforms (all must use HTTPS)
-- **Live Website Hosting:** InfinityFree free static hosting (`https://akzhanotarbayevaassignment.ifree.page`) over HTTPS.
+- **Live Website Hosting:** InfinityFree free static hosting (`https://akzhanotarbayevassignment.ifree.page`) over HTTPS.
 - **Source Code & Release Hosting:** GitHub public repository (`https://github.com/Aceshgh/tsis01-24B031082`) over HTTPS.
 
 ## Public URL
-`https://akzhanotarbayevaassignment.ifree.page`
+`https://akzhanotarbayevassignment.ifree.page`
 
 ## Release tag
 `v1.0`

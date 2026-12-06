@@ -17,7 +17,7 @@ Conducted a manual walkthrough (`T-12`) with a peer on desktop and mobile views 
 - **Subdomain DNS cache delay on initial Wi-Fi:** Verified reachability across networks and documented up to 72-hour DNS propagation behavior.
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
-- **HTTPS:** Served over `https://akzhanotarbayevaassignment.ifree.page` with relative `./` asset paths so resources load securely.
+- **HTTPS:** Served over `https://akzhanotarbayevassignment.ifree.page` with relative `./` asset paths so resources load securely.
 - **Input validation & authentication:** The portfolio has no login/authentication flow and no backend form submission endpoint, eliminating server-side input injection risk.
 - **Secrets & PII:** Audited repository files and Git commits to ensure zero passwords, API keys, tokens, phone numbers, home addresses, IINs, grades, or documents are present.
 - **Failure handling & backup:** Fallback initials/styling handle missing media gracefully, while the Git repository (`tsis01-24B031082`, tag `v1.0`) and `dist/` build serve as versioned backups.

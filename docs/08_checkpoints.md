@@ -17,5 +17,5 @@
 - Recorded AI exchanges (`ai/exchange-01.md` through `ai/exchange-06.md`) and completed the agentic review table (`docs/05_ai_review.md`).
 
 ## 05 Launch
-- Deployed `dist/` to `https://akzhanotarbayevaassignment.ifree.page` over HTTPS and documented launch details in `docs/06_deployment.md` and `submission/04_Demo.txt`.
+- Deployed `dist/` to `https://akzhanotarbayevassignment.ifree.page` over HTTPS and documented launch details in `docs/06_deployment.md` and `submission/04_Demo.txt`.
 - Populated `submission.json`, assembled `submission/` deliverables (`01_Report.pdf`, `02_Source.txt`, `03_AI_Evidence.pdf`, `04_Demo.txt`, `05_presentation.pptx`), and prepared Git tag `v1.0`.

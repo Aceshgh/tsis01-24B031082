@@ -6,7 +6,7 @@
 - **Program:** 3rd-year student at KBTU, Computing Engineering and Software (alumnus of Kazakh-Russian Gymnasium No. 38)
 
 ## Links
-- **Live Website (HTTPS):** https://akzhanotarbayevaassignment.ifree.page
+- **Live Website (HTTPS):** https://akzhanotarbayevassignment.ifree.page
 - **GitHub Repository:** https://github.com/Aceshgh/tsis01-24B031082
 - **Release Tag:** `v1.0`
 

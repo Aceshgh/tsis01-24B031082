@@ -6,7 +6,7 @@ model: Gemini
 stage: review
 ---
 ## Prompt summary
-Perform final pre-submission audit of repository structure (`tsis01-24И031082`), Git initialization/tagging (`v1.0`), `submission.json`, and synchronization between Markdown/CSV sources and `submission/` deliverables.
+Perform final pre-submission audit of repository structure (`tsis01-24B031082`), Git initialization/tagging (`v1.0`), `submission.json`, and synchronization between Markdown/CSV sources and `submission/` deliverables.
 
 ## Exact prompt
 Verify the complete TSIS #01 repository structure against the Submission Guide, fix Git repository initialization inside `project/`, prepare `submission.json`, and align `01_Report.pdf` and `03_AI_Evidence.pdf` with the `docs/` and `ai/` Markdown files.

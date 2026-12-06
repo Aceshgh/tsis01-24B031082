@@ -1,4 +1,4 @@
-URL: https://
+URL: https://akzhanotarbayevassignment.ifree.page
 Commit: v1.0
 Test credentials: see submission form / not required
-Known limitations:
+Known limitations: Hosted on InfinityFree free tier, where newly registered subdomains may experience DNS propagation delays of up to 72 hours; static client-side portfolio with no user authentication, backend database, or third-party analytics.

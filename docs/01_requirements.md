@@ -12,7 +12,7 @@ Recruiters, hackathon and game-jam teammates, university peers, and collaborator
 ## Scope
 - Single-page responsive portfolio site with sections for Hero/Intro, About, Education, Projects, Music & Extracurriculars, Future Plans, Contact, and Privacy.
 - Client-side localization (`kk`, `ru`, `en`) in UTF-8 with dynamic `<html lang>` updates.
-- Static deployment over HTTPS on InfinityFree (`https://akzhanotarbayevaassignment.ifree.page`) and release tag `v1.0` in GitHub repository `tsis01-24B031082`.
+- Static deployment over HTTPS on InfinityFree (`https://akzhanotarbayevassignment.ifree.page`) and release tag `v1.0` in GitHub repository `tsis01-24B031082`.
 
 ## Constraints
 - Zero budget: free tier hosting and free development tools only.
